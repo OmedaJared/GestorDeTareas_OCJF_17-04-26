@@ -1,5 +1,5 @@
 Olmeda Castillo Jared Fernando.
-
+correo:24308060610036@cetis61.edu.mx
 Especialidad 4-D:programación.
 
 <img width="1280" height="720" alt="WIN_20260417_11_10_58_Pro" src="https://github.com/user-attachments/assets/d230881a-5371-48ad-ad2c-5be1c8ce0ecd" />
