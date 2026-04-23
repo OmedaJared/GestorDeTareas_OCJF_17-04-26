@@ -1,4 +1,9 @@
-# 📋 TaskManager - Sistema de Gestión de Tareas
+Olmeda Castillo Jared Fernando.
+
+Especialidad 4-D:programación.
+
+<img width="1280" height="720" alt="WIN_20260417_11_10_58_Pro" src="https://github.com/user-attachments/assets/d230881a-5371-48ad-ad2c-5be1c8ce0ecd" />
+
 
 ## ✨ Características
 
