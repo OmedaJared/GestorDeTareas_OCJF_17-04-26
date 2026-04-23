@@ -1,7 +1,5 @@
 # 📋 TaskManager - Sistema de Gestión de Tareas
 
-Un sistema moderno de gestión de tareas con diseño inspirado en Discord, construido con Flask y MongoDB Atlas.
-
 ## ✨ Características
 
 - 🎨 **Diseño Discord-like**: Interfaz moderna con tema oscuro y colores característicos
